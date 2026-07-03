@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Voice Battle</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎤 Voice Battle</h1>
+
+    <p class="subtitle">Экран ведущего</p>
+
+    <div class="setup" id="setup">
+
+        <h2>Количество участников</h2>
+
+        <div class="counter">
+
+            <button id="minus">−</button>
+
+            <span id="count">4</span>
+
+            <button id="plus">+</button>
+
+        </div>
+
+        <button id="createGame">
+            Создать игру
+        </button>
+
+    </div>
+
+    <div class="waiting" id="waiting" style="display:none;">
+
+        <h2>Комната создана</h2>
+
+        <h3 id="roomCode">------</h3>
+
+        <p id="connectedPlayers">
+            Подключено: 0 / 4
+        </p>
+
+        <div id="players">
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="host.js"></script>
+
+</body>
+
+</html>

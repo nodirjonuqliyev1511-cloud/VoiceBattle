@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Voice Battle</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>🎤 Voice Battle</h1>
+
+<p>Введите своё имя</p>
+
+<input
+id="playerName"
+type="text"
+placeholder="Ваше имя"
+>
+
+<button id="joinBtn">
+Подключиться
+</button>
+
+<p id="status"></p>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="player.js"></script>
+
+</body>
+</html>
